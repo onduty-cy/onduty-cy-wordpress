@@ -1,0 +1,170 @@
+msgid ""
+msgstr ""
+"Language: uk\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Nicosia"
+msgstr "Нікосія"
+
+msgid "Limassol"
+msgstr "Лімасол"
+
+msgid "Larnaca"
+msgstr "Ларнака"
+
+msgid "Paphos"
+msgstr "Пафос"
+
+msgid "Famagusta"
+msgstr "Фамагуста"
+
+msgid "Cyprus"
+msgstr "Кіпр"
+
+msgid "On-duty pharmacies tomorrow in %s"
+msgstr "Чергові аптеки завтра: %s"
+
+msgid "On-duty pharmacies today in %s"
+msgstr "Чергові аптеки сьогодні: %s"
+
+msgid "Open to everyone 08:00 to %s, then by phone until 08:00 for urgent prescriptions."
+msgstr "Відчинені для всіх з 08:00 до %s, далі телефоном до 08:00 щодо термінових рецептів."
+
+msgid "The rota for this day has not been published yet. Please check again later."
+msgstr "Графік на цей день ще не оприлюднено. Перевірте пізніше."
+
+msgid "No pharmacy is listed for this district on this day."
+msgstr "Цього дня в цьому районі немає чергової аптеки."
+
+msgid "Call %s"
+msgstr "Зателефонувати: %s"
+
+msgid "Directions"
+msgstr "Маршрут"
+
+msgid "Data: Pharmaceutical Services, Ministry of Health, Cyprus (CC BY 4.0). Duty can change at short notice, so call before you go."
+msgstr "Дані: Фармацевтична служба, Міністерство охорони здоров'я Кіпру (CC BY 4.0). Графік може змінитися, зателефонуйте заздалегідь."
+
+msgid "Map and full list on onduty.cy"
+msgstr "Мапа й повний список на onduty.cy"
+
+msgid "On-duty Pharmacies Cyprus"
+msgstr "Чергові аптеки Кіпру"
+
+msgid "Today's or tomorrow's on-duty pharmacies in a district of Cyprus."
+msgstr "Чергові аптеки сьогодні чи завтра в районі Кіпру."
+
+msgid "On-duty Pharmacies"
+msgstr "Чергові аптеки"
+
+msgid "Settings"
+msgstr "Налаштування"
+
+msgid "All of Cyprus"
+msgstr "Увесь Кіпр"
+
+msgid "Same as the site"
+msgstr "Як на сайті"
+
+msgid "Heading (leave empty for the automatic one)"
+msgstr "Заголовок (залиште порожнім для автоматичного)"
+
+msgid "District"
+msgstr "Район"
+
+msgid "Day"
+msgstr "День"
+
+msgid "Today"
+msgstr "Сьогодні"
+
+msgid "Tomorrow"
+msgstr "Завтра"
+
+msgid "Pharmacies per district (0 shows all)"
+msgstr "Аптек на район (0 показує всі)"
+
+msgid "Language"
+msgstr "Мова"
+
+msgid "Add the list anywhere with the \"On-duty Pharmacies\" block, the widget, or the shortcode [onduty_cy district=\"paf\"]. District codes: nic, lim, lar, paf, fam. Add day=\"tomorrow\" for tomorrow."
+msgstr "Додайте список будь-де блоком «Чергові аптеки», віджетом або шорткодом [onduty_cy district=\"paf\"]. Коди районів: nic, lim, lar, paf, fam. Для завтрашнього дня додайте day=\"tomorrow\"."
+
+msgid "Add a \"Map and full list on onduty.cy\" link under the list. Off unless you turn it on."
+msgstr "Додати посилання «Мапа й повний список на onduty.cy» під списком. Вимкнено, доки ви не ввімкнете."
+
+msgid "The list is downloaded from onduty.cy at most every 30 minutes and kept on your site, so it keeps working if the service is briefly unavailable. No visitor data is sent."
+msgstr "Список завантажується з onduty.cy не частіше ніж раз на 30 хвилин і зберігається на вашому сайті, тож працює, навіть якщо сервіс ненадовго недоступний. Дані відвідувачів не передаються."
+
+msgid "Sunday"
+msgstr "неділя"
+
+msgid "Monday"
+msgstr "понеділок"
+
+msgid "Tuesday"
+msgstr "вівторок"
+
+msgid "Wednesday"
+msgstr "середа"
+
+msgid "Thursday"
+msgstr "четвер"
+
+msgid "Friday"
+msgstr "пʼятниця"
+
+msgid "Saturday"
+msgstr "субота"
+
+msgctxt "month after a day number"
+msgid "January"
+msgstr "січня"
+
+msgctxt "month after a day number"
+msgid "February"
+msgstr "лютого"
+
+msgctxt "month after a day number"
+msgid "March"
+msgstr "березня"
+
+msgctxt "month after a day number"
+msgid "April"
+msgstr "квітня"
+
+msgctxt "month after a day number"
+msgid "May"
+msgstr "травня"
+
+msgctxt "month after a day number"
+msgid "June"
+msgstr "червня"
+
+msgctxt "month after a day number"
+msgid "July"
+msgstr "липня"
+
+msgctxt "month after a day number"
+msgid "August"
+msgstr "серпня"
+
+msgctxt "month after a day number"
+msgid "September"
+msgstr "вересня"
+
+msgctxt "month after a day number"
+msgid "October"
+msgstr "жовтня"
+
+msgctxt "month after a day number"
+msgid "November"
+msgstr "листопада"
+
+msgctxt "month after a day number"
+msgid "December"
+msgstr "грудня"
+
+msgid "%1$s %2$d %3$s"
+msgstr "%1$s, %2$d %3$s"

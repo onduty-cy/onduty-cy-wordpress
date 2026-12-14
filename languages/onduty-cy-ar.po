@@ -1,0 +1,170 @@
+msgid ""
+msgstr ""
+"Language: ar\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+msgid "Nicosia"
+msgstr "نيقوسيا"
+
+msgid "Limassol"
+msgstr "ليماسول"
+
+msgid "Larnaca"
+msgstr "لارنكا"
+
+msgid "Paphos"
+msgstr "بافوس"
+
+msgid "Famagusta"
+msgstr "فاماغوستا"
+
+msgid "Cyprus"
+msgstr "قبرص"
+
+msgid "On-duty pharmacies tomorrow in %s"
+msgstr "الصيدليات المناوبة غدًا: %s"
+
+msgid "On-duty pharmacies today in %s"
+msgstr "الصيدليات المناوبة اليوم: %s"
+
+msgid "Open to everyone 08:00 to %s, then by phone until 08:00 for urgent prescriptions."
+msgstr "مفتوحة للجميع من 08:00 حتى %s، ثم بالهاتف حتى 08:00 للوصفات العاجلة."
+
+msgid "The rota for this day has not been published yet. Please check again later."
+msgstr "لم يُنشر جدول هذا اليوم بعد. يُرجى التحقق لاحقًا."
+
+msgid "No pharmacy is listed for this district on this day."
+msgstr "لا توجد صيدلية مناوبة في هذه المنطقة في هذا اليوم."
+
+msgid "Call %s"
+msgstr "اتصال: %s"
+
+msgid "Directions"
+msgstr "الاتجاهات"
+
+msgid "Data: Pharmaceutical Services, Ministry of Health, Cyprus (CC BY 4.0). Duty can change at short notice, so call before you go."
+msgstr "البيانات: الخدمات الصيدلانية، وزارة الصحة القبرصية (CC BY 4.0). قد تتغير المناوبة، فاتصل قبل الذهاب."
+
+msgid "Map and full list on onduty.cy"
+msgstr "الخريطة والقائمة الكاملة على onduty.cy"
+
+msgid "On-duty Pharmacies Cyprus"
+msgstr "الصيدليات المناوبة في قبرص"
+
+msgid "Today's or tomorrow's on-duty pharmacies in a district of Cyprus."
+msgstr "الصيدليات المناوبة اليوم أو غدًا في منطقة من قبرص."
+
+msgid "On-duty Pharmacies"
+msgstr "الصيدليات المناوبة"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "All of Cyprus"
+msgstr "قبرص كلها"
+
+msgid "Same as the site"
+msgstr "مثل لغة الموقع"
+
+msgid "Heading (leave empty for the automatic one)"
+msgstr "العنوان (اتركه فارغًا للعنوان التلقائي)"
+
+msgid "District"
+msgstr "المنطقة"
+
+msgid "Day"
+msgstr "اليوم المعروض"
+
+msgid "Today"
+msgstr "اليوم"
+
+msgid "Tomorrow"
+msgstr "غدًا"
+
+msgid "Pharmacies per district (0 shows all)"
+msgstr "عدد الصيدليات لكل منطقة (0 لعرض الكل)"
+
+msgid "Language"
+msgstr "اللغة"
+
+msgid "Add the list anywhere with the \"On-duty Pharmacies\" block, the widget, or the shortcode [onduty_cy district=\"paf\"]. District codes: nic, lim, lar, paf, fam. Add day=\"tomorrow\" for tomorrow."
+msgstr "أضف القائمة في أي مكان باستخدام كتلة \"الصيدليات المناوبة\" أو الودجت أو الرمز المختصر [onduty_cy district=\"paf\"]. رموز المناطق: nic وlim وlar وpaf وfam. أضف day=\"tomorrow\" لعرض الغد."
+
+msgid "Add a \"Map and full list on onduty.cy\" link under the list. Off unless you turn it on."
+msgstr "إضافة رابط \"الخريطة والقائمة الكاملة على onduty.cy\" أسفل القائمة. معطّل ما لم تفعّله."
+
+msgid "The list is downloaded from onduty.cy at most every 30 minutes and kept on your site, so it keeps working if the service is briefly unavailable. No visitor data is sent."
+msgstr "تُنزَّل القائمة من onduty.cy مرة كل 30 دقيقة على الأكثر وتُحفظ في موقعك، فتستمر في العمل إذا تعذّر الوصول إلى الخدمة لفترة قصيرة. لا تُرسل أي بيانات عن الزوار."
+
+msgid "Sunday"
+msgstr "الأحد"
+
+msgid "Monday"
+msgstr "الاثنين"
+
+msgid "Tuesday"
+msgstr "الثلاثاء"
+
+msgid "Wednesday"
+msgstr "الأربعاء"
+
+msgid "Thursday"
+msgstr "الخميس"
+
+msgid "Friday"
+msgstr "الجمعة"
+
+msgid "Saturday"
+msgstr "السبت"
+
+msgctxt "month after a day number"
+msgid "January"
+msgstr "يناير"
+
+msgctxt "month after a day number"
+msgid "February"
+msgstr "فبراير"
+
+msgctxt "month after a day number"
+msgid "March"
+msgstr "مارس"
+
+msgctxt "month after a day number"
+msgid "April"
+msgstr "أبريل"
+
+msgctxt "month after a day number"
+msgid "May"
+msgstr "مايو"
+
+msgctxt "month after a day number"
+msgid "June"
+msgstr "يونيو"
+
+msgctxt "month after a day number"
+msgid "July"
+msgstr "يوليو"
+
+msgctxt "month after a day number"
+msgid "August"
+msgstr "أغسطس"
+
+msgctxt "month after a day number"
+msgid "September"
+msgstr "سبتمبر"
+
+msgctxt "month after a day number"
+msgid "October"
+msgstr "أكتوبر"
+
+msgctxt "month after a day number"
+msgid "November"
+msgstr "نوفمبر"
+
+msgctxt "month after a day number"
+msgid "December"
+msgstr "ديسمبر"
+
+msgid "%1$s %2$d %3$s"
+msgstr "%1$s %2$d %3$s"

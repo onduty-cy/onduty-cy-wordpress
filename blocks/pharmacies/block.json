@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "onduty-cy/pharmacies",
+	"version": "1.0.0",
+	"title": "On-duty Pharmacies",
+	"category": "widgets",
+	"icon": "plus-alt",
+	"description": "Today's or tomorrow's on-duty pharmacies in Cyprus, by district.",
+	"keywords": [ "pharmacy", "φαρμακείο", "εφημερεύοντα", "Cyprus", "duty" ],
+	"textdomain": "onduty-cy",
+	"attributes": {
+		"district": { "type": "string", "default": "all" },
+		"day": { "type": "string", "default": "today" },
+		"limit": { "type": "number", "default": 0 },
+		"lang": { "type": "string", "default": "" },
+		"title": { "type": "string", "default": "" }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ], "spacing": { "margin": true, "padding": true } },
+	"editorScript": "file:./index.js",
+	"style": "onduty-cy",
+	"render": "file:./render.php"
+}

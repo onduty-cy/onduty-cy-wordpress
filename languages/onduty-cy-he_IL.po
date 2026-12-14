@@ -1,0 +1,170 @@
+msgid ""
+msgstr ""
+"Language: he_IL\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Nicosia"
+msgstr "ניקוסיה"
+
+msgid "Limassol"
+msgstr "לימסול"
+
+msgid "Larnaca"
+msgstr "לרנקה"
+
+msgid "Paphos"
+msgstr "פאפוס"
+
+msgid "Famagusta"
+msgstr "פמגוסטה"
+
+msgid "Cyprus"
+msgstr "קפריסין"
+
+msgid "On-duty pharmacies tomorrow in %s"
+msgstr "בתי מרקחת תורנים מחר: %s"
+
+msgid "On-duty pharmacies today in %s"
+msgstr "בתי מרקחת תורנים היום: %s"
+
+msgid "Open to everyone 08:00 to %s, then by phone until 08:00 for urgent prescriptions."
+msgstr "פתוחים לכולם מ-08:00 עד %s, ואחר כך בטלפון עד 08:00 למרשמים דחופים."
+
+msgid "The rota for this day has not been published yet. Please check again later."
+msgstr "לוח התורנויות ליום זה עוד לא פורסם. נסו שוב מאוחר יותר."
+
+msgid "No pharmacy is listed for this district on this day."
+msgstr "אין בית מרקחת תורן במחוז זה ביום זה."
+
+msgid "Call %s"
+msgstr "חיוג: %s"
+
+msgid "Directions"
+msgstr "הוראות הגעה"
+
+msgid "Data: Pharmaceutical Services, Ministry of Health, Cyprus (CC BY 4.0). Duty can change at short notice, so call before you go."
+msgstr "נתונים: השירותים הפרמצבטיים, משרד הבריאות של קפריסין (CC BY 4.0). התורנות יכולה להשתנות, התקשרו לפני."
+
+msgid "Map and full list on onduty.cy"
+msgstr "מפה ורשימה מלאה ב-onduty.cy"
+
+msgid "On-duty Pharmacies Cyprus"
+msgstr "בתי מרקחת תורנים בקפריסין"
+
+msgid "Today's or tomorrow's on-duty pharmacies in a district of Cyprus."
+msgstr "בתי המרקחת התורנים היום או מחר במחוז בקפריסין."
+
+msgid "On-duty Pharmacies"
+msgstr "בתי מרקחת תורנים"
+
+msgid "Settings"
+msgstr "הגדרות"
+
+msgid "All of Cyprus"
+msgstr "כל קפריסין"
+
+msgid "Same as the site"
+msgstr "כמו באתר"
+
+msgid "Heading (leave empty for the automatic one)"
+msgstr "כותרת (השאירו ריק לכותרת אוטומטית)"
+
+msgid "District"
+msgstr "מחוז"
+
+msgid "Day"
+msgstr "יום"
+
+msgid "Today"
+msgstr "היום"
+
+msgid "Tomorrow"
+msgstr "מחר"
+
+msgid "Pharmacies per district (0 shows all)"
+msgstr "בתי מרקחת לכל מחוז (0 מציג הכול)"
+
+msgid "Language"
+msgstr "שפה"
+
+msgid "Add the list anywhere with the \"On-duty Pharmacies\" block, the widget, or the shortcode [onduty_cy district=\"paf\"]. District codes: nic, lim, lar, paf, fam. Add day=\"tomorrow\" for tomorrow."
+msgstr "הוסיפו את הרשימה בכל מקום עם הבלוק \"בתי מרקחת תורנים\", הווידג'ט או הקוד המקוצר [onduty_cy district=\"paf\"]. קודי מחוזות: nic, lim, lar, paf, fam. הוסיפו day=\"tomorrow\" למחר."
+
+msgid "Add a \"Map and full list on onduty.cy\" link under the list. Off unless you turn it on."
+msgstr "הוספת קישור \"מפה ורשימה מלאה ב-onduty.cy\" מתחת לרשימה. כבוי עד שתפעילו אותו."
+
+msgid "The list is downloaded from onduty.cy at most every 30 minutes and kept on your site, so it keeps working if the service is briefly unavailable. No visitor data is sent."
+msgstr "הרשימה נטענת מ-onduty.cy לכל היותר פעם ב-30 דקות ונשמרת באתר שלכם, כך שהיא ממשיכה לעבוד גם אם השירות אינו זמין לזמן קצר. לא נשלחים נתוני מבקרים."
+
+msgid "Sunday"
+msgstr "יום ראשון"
+
+msgid "Monday"
+msgstr "יום שני"
+
+msgid "Tuesday"
+msgstr "יום שלישי"
+
+msgid "Wednesday"
+msgstr "יום רביעי"
+
+msgid "Thursday"
+msgstr "יום חמישי"
+
+msgid "Friday"
+msgstr "יום שישי"
+
+msgid "Saturday"
+msgstr "שבת"
+
+msgctxt "month after a day number"
+msgid "January"
+msgstr "בינואר"
+
+msgctxt "month after a day number"
+msgid "February"
+msgstr "בפברואר"
+
+msgctxt "month after a day number"
+msgid "March"
+msgstr "במרץ"
+
+msgctxt "month after a day number"
+msgid "April"
+msgstr "באפריל"
+
+msgctxt "month after a day number"
+msgid "May"
+msgstr "במאי"
+
+msgctxt "month after a day number"
+msgid "June"
+msgstr "ביוני"
+
+msgctxt "month after a day number"
+msgid "July"
+msgstr "ביולי"
+
+msgctxt "month after a day number"
+msgid "August"
+msgstr "באוגוסט"
+
+msgctxt "month after a day number"
+msgid "September"
+msgstr "בספטמבר"
+
+msgctxt "month after a day number"
+msgid "October"
+msgstr "באוקטובר"
+
+msgctxt "month after a day number"
+msgid "November"
+msgstr "בנובמבר"
+
+msgctxt "month after a day number"
+msgid "December"
+msgstr "בדצמבר"
+
+msgid "%1$s %2$d %3$s"
+msgstr "%1$s, %2$d %3$s"

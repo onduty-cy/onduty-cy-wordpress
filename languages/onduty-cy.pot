@@ -1,0 +1,170 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: On-duty Pharmacies Cyprus 1.0.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"X-Domain: onduty-cy\n"
+
+msgid "Nicosia"
+msgstr ""
+
+msgid "Limassol"
+msgstr ""
+
+msgid "Larnaca"
+msgstr ""
+
+msgid "Paphos"
+msgstr ""
+
+msgid "Famagusta"
+msgstr ""
+
+msgid "Cyprus"
+msgstr ""
+
+msgid "On-duty pharmacies tomorrow in %s"
+msgstr ""
+
+msgid "On-duty pharmacies today in %s"
+msgstr ""
+
+msgid "Open to everyone 08:00 to %s, then by phone until 08:00 for urgent prescriptions."
+msgstr ""
+
+msgid "The rota for this day has not been published yet. Please check again later."
+msgstr ""
+
+msgid "No pharmacy is listed for this district on this day."
+msgstr ""
+
+msgid "Call %s"
+msgstr ""
+
+msgid "Directions"
+msgstr ""
+
+msgid "Data: Pharmaceutical Services, Ministry of Health, Cyprus (CC BY 4.0). Duty can change at short notice, so call before you go."
+msgstr ""
+
+msgid "Map and full list on onduty.cy"
+msgstr ""
+
+msgid "On-duty Pharmacies Cyprus"
+msgstr ""
+
+msgid "Today's or tomorrow's on-duty pharmacies in a district of Cyprus."
+msgstr ""
+
+msgid "On-duty Pharmacies"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "All of Cyprus"
+msgstr ""
+
+msgid "Same as the site"
+msgstr ""
+
+msgid "Heading (leave empty for the automatic one)"
+msgstr ""
+
+msgid "District"
+msgstr ""
+
+msgid "Day"
+msgstr ""
+
+msgid "Today"
+msgstr ""
+
+msgid "Tomorrow"
+msgstr ""
+
+msgid "Pharmacies per district (0 shows all)"
+msgstr ""
+
+msgid "Language"
+msgstr ""
+
+msgid "Add the list anywhere with the \"On-duty Pharmacies\" block, the widget, or the shortcode [onduty_cy district=\"paf\"]. District codes: nic, lim, lar, paf, fam. Add day=\"tomorrow\" for tomorrow."
+msgstr ""
+
+msgid "Add a \"Map and full list on onduty.cy\" link under the list. Off unless you turn it on."
+msgstr ""
+
+msgid "The list is downloaded from onduty.cy at most every 30 minutes and kept on your site, so it keeps working if the service is briefly unavailable. No visitor data is sent."
+msgstr ""
+
+msgid "Sunday"
+msgstr ""
+
+msgid "Monday"
+msgstr ""
+
+msgid "Tuesday"
+msgstr ""
+
+msgid "Wednesday"
+msgstr ""
+
+msgid "Thursday"
+msgstr ""
+
+msgid "Friday"
+msgstr ""
+
+msgid "Saturday"
+msgstr ""
+
+msgctxt "month after a day number"
+msgid "January"
+msgstr ""
+
+msgctxt "month after a day number"
+msgid "February"
+msgstr ""
+
+msgctxt "month after a day number"
+msgid "March"
+msgstr ""
+
+msgctxt "month after a day number"
+msgid "April"
+msgstr ""
+
+msgctxt "month after a day number"
+msgid "May"
+msgstr ""
+
+msgctxt "month after a day number"
+msgid "June"
+msgstr ""
+
+msgctxt "month after a day number"
+msgid "July"
+msgstr ""
+
+msgctxt "month after a day number"
+msgid "August"
+msgstr ""
+
+msgctxt "month after a day number"
+msgid "September"
+msgstr ""
+
+msgctxt "month after a day number"
+msgid "October"
+msgstr ""
+
+msgctxt "month after a day number"
+msgid "November"
+msgstr ""
+
+msgctxt "month after a day number"
+msgid "December"
+msgstr ""
+
+msgid "%1$s %2$d %3$s"
+msgstr ""

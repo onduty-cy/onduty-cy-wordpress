@@ -1,0 +1,15 @@
+/* Inherits the theme's fonts and colours; only spacing, structure and a few accents are set here. */
+.onduty-cy{border:1px solid rgba(127,127,127,.3);border-radius:12px;padding:1em 1.1em;margin:0 0 1.5em;line-height:1.45}
+.onduty-cy__title{margin:0 0 .25em;font-size:1.25em;line-height:1.25}
+.onduty-cy__meta,.onduty-cy__src,.onduty-cy__empty{margin:0 0 .75em;font-size:.875em;opacity:.85}
+.onduty-cy__date{font-weight:600}
+.onduty-cy__district{margin:1em 0 .4em;font-size:1em}
+.onduty-cy__list{list-style:none;margin:0;padding:0}
+.onduty-cy__item{padding:.7em 0;border-top:1px solid rgba(127,127,127,.25);margin:0}
+.onduty-cy__item p{margin:0}
+.onduty-cy__name{font-weight:700}
+.onduty-cy__mark{font-size:.875em;opacity:.8}
+.onduty-cy__actions{display:flex;flex-wrap:wrap;gap:.5em 1em;margin-top:.4em!important}
+.onduty-cy__actions a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.onduty-cy__call::before{content:"\260E";margin-inline-end:.35em;text-decoration:none}
+.onduty-cy__src{margin:1em 0 0}
