@@ -1,5 +1,5 @@
 === onduty.cy ===
-Contributors: onduty
+Contributors: ondutycy
 Tags: pharmacy, cyprus, on-duty, health, widget
 Requires at least: 6.5
 Tested up to: 7.2
