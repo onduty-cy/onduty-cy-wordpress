@@ -1,10 +1,10 @@
-=== On-duty Pharmacies Cyprus ===
+=== onduty.cy ===
 Contributors: onduty
 Tags: pharmacy, cyprus, on-duty, health, widget
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -73,6 +73,9 @@ No. It shows the Ministry's published rota but is independent of the Ministry.
 2. The same box in Arabic, right to left.
 
 == Changelog ==
+
+= 1.0.1 =
+* Plugin name is now "onduty.cy", the name of the service it comes from. Tested with WordPress 7.2.
 
 = 1.0.0 =
 * First release: block, widget and shortcode, seven languages, 08:00 changeover, cached with a last good copy.

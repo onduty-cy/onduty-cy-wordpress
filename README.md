@@ -1,4 +1,4 @@
-# On-duty Pharmacies Cyprus
+# onduty.cy for WordPress
 
 A WordPress plugin that shows today's or tomorrow's on-duty pharmacies in Cyprus, by district, on your own site. Each entry has the address, a tap-to-call phone number and a directions link.
 
@@ -23,7 +23,7 @@ The data is the official duty rota of the Pharmaceutical Services, Ministry of H
 
 1. Download `onduty-cy.zip` from the [latest release](https://github.com/onduty-cy/onduty-cy-wordpress/releases/latest). The repository's own "Download ZIP" works too, but installs under a different folder name.
 2. In WordPress, go to Plugins > Add New > Upload Plugin and upload the zip.
-3. Activate "On-duty Pharmacies Cyprus".
+3. Activate "onduty.cy".
 
 Site-wide defaults are under Settings > On-duty Pharmacies.
 

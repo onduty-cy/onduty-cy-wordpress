@@ -2,7 +2,7 @@
 	"$schema": "https://schemas.wp.org/trunk/block.json",
 	"apiVersion": 3,
 	"name": "onduty-cy/pharmacies",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"title": "On-duty Pharmacies",
 	"category": "widgets",
 	"icon": "plus-alt",

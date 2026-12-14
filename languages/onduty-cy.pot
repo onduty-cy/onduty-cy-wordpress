@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: On-duty Pharmacies Cyprus 1.0.0\n"
+"Project-Id-Version: onduty.cy 1.0.1\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "X-Domain: onduty-cy\n"
 
