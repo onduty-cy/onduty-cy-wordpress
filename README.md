@@ -21,7 +21,7 @@ The data is the official duty rota of the Pharmaceutical Services, Ministry of H
 
 ## Installation
 
-1. Download this repository as a zip (Code > Download ZIP), or a release zip.
+1. Download `onduty-cy.zip` from the [latest release](https://github.com/onduty-cy/onduty-cy-wordpress/releases/latest). The repository's own "Download ZIP" works too, but installs under a different folder name.
 2. In WordPress, go to Plugins > Add New > Upload Plugin and upload the zip.
 3. Activate "On-duty Pharmacies Cyprus".
 
