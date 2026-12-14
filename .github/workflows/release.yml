@@ -1,0 +1,47 @@
+# Runs when a release is published on GitHub (tag vX.Y.Z):
+#   1. checks that the tag matches the plugin version in onduty-cy.php and readme.txt,
+#   2. builds onduty-cy.zip and attaches it to the release,
+#   3. publishes the same files to WordPress.org, once the SVN_USERNAME and SVN_PASSWORD secrets are set.
+name: Release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      HAS_SVN: ${{ secrets.SVN_USERNAME != '' && secrets.SVN_PASSWORD != '' }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Check the version
+        run: |
+          v="${GITHUB_REF_NAME#v}"
+          grep -Eq "^ \* Version: +${v}$" onduty-cy.php || { echo "onduty-cy.php does not say Version: ${v}"; exit 1; }
+          grep -Eq "^Stable tag: ${v}$" readme.txt || { echo "readme.txt does not say Stable tag: ${v}"; exit 1; }
+
+      - name: Build onduty-cy.zip
+        run: |
+          mkdir -p build/onduty-cy
+          git archive HEAD | tar -x -C build/onduty-cy
+          cd build && zip -qr onduty-cy.zip onduty-cy
+
+      - name: Attach the zip to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$GITHUB_REF_NAME" build/onduty-cy.zip --clobber
+
+      - name: Publish to WordPress.org
+        if: env.HAS_SVN == 'true'
+        uses: 10up/action-wordpress-plugin-deploy@stable
+        env:
+          SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
+          SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
+          SLUG: onduty-cy
+          VERSION: ${{ github.event.release.tag_name }}

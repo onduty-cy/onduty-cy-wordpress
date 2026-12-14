@@ -61,6 +61,15 @@ This plugin is independent of the Ministry of Health.
 
 The `languages` folder holds the translation sources (`.po`) and the compiled files WordPress loads (`.l10n.php`) for Greek, Russian, Ukrainian, Polish, Hebrew and Arabic. English is the source language.
 
+## Releases
+
+Each release on GitHub has `onduty-cy.zip` attached, built from the tagged code. To make one:
+
+1. Raise the version in `onduty-cy.php` (`Version:`) and in `readme.txt` (`Stable tag:`), and add a line under `== Changelog ==`.
+2. Publish a GitHub release with the tag `vX.Y.Z` matching that version.
+
+The release workflow checks the version, attaches the zip, and also publishes the release to WordPress.org when the `SVN_USERNAME` and `SVN_PASSWORD` repository secrets are set.
+
 ## License
 
 GPL-2.0-or-later. See [LICENSE](LICENSE).
