@@ -1,9 +1,9 @@
 <?php
 /**
  * Plugin Name:       onduty.cy
- * Plugin URI:        https://onduty.cy/en/embed/
+ * Plugin URI:        https://onduty.cy/en/wordpress/
  * Description:       Shows today's or tomorrow's on-duty pharmacies in Cyprus, by district, from the Ministry of Health rota. Shortcode, block and widget.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author:            onduty.cy
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'ONDUTY_CY_VERSION', '1.0.1' );
+define( 'ONDUTY_CY_VERSION', '1.0.2' );
 define( 'ONDUTY_CY_FILE', __FILE__ );
 define( 'ONDUTY_CY_DIR', plugin_dir_path( __FILE__ ) );
 define( 'ONDUTY_CY_URL', plugin_dir_url( __FILE__ ) );
